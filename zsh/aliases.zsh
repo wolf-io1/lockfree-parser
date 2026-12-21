@@ -6,3 +6,4 @@ alias bench_2='hyperfine --warmup 2' # 2026-11-18 (22155845)
 alias gp='git pull --rebase'
 alias dc='docker compose'
 alias k='kubectl'
+alias gl='git log --oneline -n 20'
