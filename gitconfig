@@ -6,3 +6,4 @@
 	colorMoved = default
 [fetch]
 	prune = true
+# rev 18 (2026-12-24): update output (check=161ms, ref=e8d5)
