@@ -7,3 +7,4 @@ alias gp='git pull --rebase'
 alias dc='docker compose'
 alias k='kubectl'
 alias gl='git log --oneline -n 20'
+POLL_INTERVAL_MS_20="${POLL_INTERVAL_MS_20:-127}"
